@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drevix Solutions Private Limited | ELV &amp; Facility Management — Bengaluru</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: '#0b1628',
+            brandBlue: '#1d4ed8',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #1d4ed8;
+      cursor: pointer;
+      border: 2px solid #fff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased overflow-x-hidden">
+
+  <!-- =========================================================
+       HEADER / NAVBAR
+       ========================================================= -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-navy flex items-center justify-center shadow-sm">
+          <svg class="w-5 h-5 sm:w-6 sm:h-6 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" />
+            <path d="M12 22V12" />
+            <path d="M21 7l-9 5-9-5" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="text-base sm:text-lg font-extrabold tracking-tight text-navy">DREVIX</div>
+          <div class="text-[10px] sm:text-xs font-medium text-slate-500 tracking-wide">SOLUTIONS PVT. LTD.</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#systems" class="hover:text-brandBlue transition" data-i18n="navSystems">Systems</a>
+        <a href="#process" class="hover:text-brandBlue transition" data-i18n="navProcess">Process</a>
+        <a href="#calculator" class="hover:text-brandBlue transition" data-i18n="navTools">Engineering Tools</a>
+        <a href="#contact" class="hover:text-brandBlue transition" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <!-- Right Controls: Language Switcher + CTA -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- 3-Language Switcher -->
+        <div class="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition bg-navy text-white shadow-sm">EN</button>
+          <button type="button" data-lang="hi" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition text-slate-700 hover:text-navy">हिं</button>
+          <button type="button" data-lang="kn" class="lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition text-slate-700 hover:text-navy">ಕ</button>
+        </div>
+
+        <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-brandBlue hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold transition shadow-sm" data-i18n="navCta">
+          Request Site Survey
+        </a>
+      </div>
+    </div>
+  </header>
+
+   <!-- =========================================================
+       HERO SECTION WITH FULL-BACKGROUND AUTO CAROUSEL
+       ========================================================= -->
+  <section id="top" class="relative bg-navy text-white overflow-hidden">
+    <!-- Background Image Carousel -->
+    <div id="heroBgTrack" class="absolute inset-0 z-0">
+      <img src="https://i.postimg.cc/NfsDSm4x/watermarked-img-9495310042110499789-webp1.webp" referrerpolicy="no-referrer" alt="CCTV & Security Operations Center" class="hero-bg-slide absolute inset-0 w-full h-full object-cover opacity-100 transition-opacity duration-1000 ease-in-out" />
+      <img src="https://i.postimg.cc/SQ7VgDW1/watermarked-img-5039747430971348917.webp" referrerpolicy="no-referrer" alt="Fire Alarm & FAPA System" class="hero-bg-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000 ease-in-out" />
+      <img src="https://i.postimg.cc/nVYT30vk/watermarked-img-14434696870229914748.webp" referrerpolicy="no-referrer" alt="Access Control Panel & Intercom" class="hero-bg-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000 ease-in-out" />
+      <img src="https://i.postimg.cc/fWj58Bxg/watermarked-img-3301957828792455267.webp" referrerpolicy="no-referrer" alt="Networking & Structured Cabling" class="hero-bg-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000 ease-in-out" />
+      <img src="https://i.postimg.cc/pVYksqD4/watermarked-img-8995259804687264327.webp" referrerpolicy="no-referrer" alt="AMC & Facility Management Toolkit" class="hero-bg-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000 ease-in-out" />
+      <img src="https://i.postimg.cc/Wp6S5XMH/watermarked-img-14769020365537532109.webp" referrerpolicy="no-referrer" alt="Fire Pump Room & Life Safety" class="hero-bg-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000 ease-in-out" />
+      <img src="https://i.postimg.cc/QNkSf0p4/watermarked-img-16024433524161092524.webp" referrerpolicy="no-referrer" alt="Biometric & RFID Access Control" class="hero-bg-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000 ease-in-out" />
+    </div>
+
+    <!-- Dark Blue Gradient Overlay (taaki text bilkul saaf dikhe) -->
+    <div class="absolute inset-0 z-10 bg-gradient-to-r from-black/65 via-black/30 to-transparent pointer-events-none"></div>
+
+
+    <!-- Content -->
+    <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+      <!-- Top-Left Dynamic Slide Caption -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-5">
+        <span id="heroSlideBadge" class="inline-block px-2.5 py-1 rounded-md bg-amber-400 text-navy text-[10px] sm:text-xs font-bold uppercase tracking-wider shadow-sm">
+          CCTV &amp; VMS
+        </span>
+        <span id="heroSlideCaption" class="text-xs sm:text-sm font-semibold text-slate-200">
+          Security Operations Center &amp; IP Surveillance
+        </span>
+      </div>
+
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-amber-300 text-xs font-semibold tracking-wide mb-5 backdrop-blur-sm">
+          <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+          <span data-i18n="heroBadge">Bengaluru &amp; Karnataka • ELV &amp; Facility Management</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]" data-i18n="heroTitle">
+          Integrated ELV Systems &amp; Reliable Facility Management
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl" data-i18n="heroSubtitle">
+          End-to-end engineering, supply, installation, and SLA-backed maintenance for CCTV, Fire Alarm (FAPA), Access Control, and Structured Networking across offices, apartments, warehouses, and commercial campuses.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4">
+          <a href="#contact" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-brandBlue hover:bg-blue-600 text-white font-semibold text-sm sm:text-base transition shadow-lg shadow-blue-900/40" data-i18n="heroCtaPrimary">
+            Request Site Survey
+          </a>
+          <a href="#calculator" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm sm:text-base transition backdrop-blur-sm" data-i18n="heroCtaSecondary">
+            Explore Tools
+          </a>
+        </div>
+
+        <!-- Trust Metrics + Mini Controls -->
+        <div class="mt-12 pt-8 border-t border-white/20 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+          <div class="grid grid-cols-3 gap-6 sm:gap-10">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">5</div>
+              <div class="text-xs sm:text-sm text-slate-200 mt-1" data-i18n="metric1Label">Core ELV Systems</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">3-Stage</div>
+              <div class="text-xs sm:text-sm text-slate-200 mt-1" data-i18n="metric2Label">Single-Team Delivery</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">BLR</div>
+              <div class="text-xs sm:text-sm text-slate-200 mt-1" data-i18n="metric3Label">Bengaluru &amp; Karnataka Coverage</div>
+            </div>
+          </div>
+
+          <!-- Hero Dots Indicator -->
+          <div id="heroCarouselDots" class="flex items-center gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- =========================================================
+       CORE SYSTEMS GRID (5 CARDS)
+       ========================================================= -->
+  <section id="systems" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-brandBlue" data-i18n="systemsEyebrow">Core Systems</span>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy" data-i18n="systemsTitle">Complete Low-Voltage Engineering</h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600" data-i18n="systemsSubtitle">
+          Vendor-neutral design and installation tailored for reliability, safety compliance, and easy long-term servicing.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1: CCTV -->
+        <div class="group p-6 sm:p-7 rounded-2xl border border-slate-200 bg-white hover:border-brandBlue hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy" data-i18n="sys1Title">CCTV &amp; Video Surveillance</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="sys1Desc">
+            IP cameras (2MP–8MP), NVR/VMS servers, AI motion analytics, remote mobile viewing, and clean conduit cabling.
+          </p>
+        </div>
+
+        <!-- Card 2: Fire Alarm -->
+        <div class="group p-6 sm:p-7 rounded-2xl border border-slate-200 bg-white hover:border-brandBlue hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy" data-i18n="sys2Title">Fire Alarm &amp; PA Systems</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="sys2Desc">
+            Addressable &amp; conventional FAPA panels, smoke/heat detectors, MCPs, hooters, and voice evacuation built to NFPA/IS norms.
+          </p>
+        </div>
+
+        <!-- Card 3: Access Control -->
+        <div class="group p-6 sm:p-7 rounded-2xl border border-slate-200 bg-white hover:border-brandBlue hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy" data-i18n="sys3Title">Access Control &amp; Intercom</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="sys3Desc">
+            Biometric &amp; RFID attendance, electromagnetic door locks, flap barriers/turnstiles, and IP video door phones.
+          </p>
+        </div>
+
+        <!-- Card 4: Networking -->
+        <div class="group p-6 sm:p-7 rounded-2xl border border-slate-200 bg-white hover:border-brandBlue hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-slate-100 text-navy flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy" data-i18n="sys4Title">Networking &amp; Structured Cabling</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="sys4Desc">
+            Cat6/Cat6A and optical fiber backbones, PoE switches, enterprise Wi-Fi, VLAN segmentation, and tidy server rack dressing.
+          </p>
+        </div>
+
+        <!-- Card 5: AMC & Facility Management -->
+        <div class="group p-6 sm:p-7 rounded-2xl border border-slate-200 bg-white hover:border-brandBlue hover:shadow-lg transition md:col-span-2 lg:col-span-2">
+          <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy" data-i18n="sys5Title">AMC &amp; Facility Management</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed max-w-2xl" data-i18n="sys5Desc">
+            Preventive &amp; corrective maintenance contracts (Comprehensive &amp; Non-Comprehensive), scheduled health checks, spare-part support, and rapid SLA response for commercial offices and residential communities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       HOW WE WORK: 3 STAGES, ONE TEAM
+       ========================================================= -->
+  <section id="process" class="py-16 sm:py-24 bg-navy text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400" data-i18n="processEyebrow">How We Work</span>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold" data-i18n="processTitle">3 Stages, One Team</h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-300" data-i18n="processSubtitle">
+          Zero handoff gaps between planning, execution, and long-term uptime.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-7 rounded-2xl bg-white/5 border border-white/10">
+          <div class="text-3xl font-extrabold text-amber-400 mb-4">01</div>
+          <h3 class="text-lg font-bold" data-i18n="stage1Title">Design &amp; BOQ</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed" data-i18n="stage1Desc">
+            Site survey, coverage mapping, cable routing plans, and transparent vendor-neutral Bill of Quantities.
+          </p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white/5 border border-white/10">
+          <div class="text-3xl font-extrabold text-amber-400 mb-4">02</div>
+          <h3 class="text-lg font-bold" data-i18n="stage2Title">Supply, Install &amp; Commission</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed" data-i18n="stage2Desc">
+            Clean installation, labeling, testing, IP/VLAN configuration, handover documentation, and staff training.
+          </p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white/5 border border-white/10">
+          <div class="text-3xl font-extrabold text-amber-400 mb-4">03</div>
+          <h3 class="text-lg font-bold" data-i18n="stage3Title">AMC &amp; Ongoing Support</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed" data-i18n="stage3Desc">
+            Preventive visits, firmware updates, fault diagnosis, and dedicated support to keep systems running 24/7.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FREE ENGINEERING TOOLS (TABBED CALCULATORS)
+       ========================================================= -->
+  <section id="calculator" class="py-16 md:py-24 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-brandBlue" data-i18n="calcEyebrow">Free Engineering Tools</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-navy" data-i18n="toolkitTitle">ELV Engineering Calculators</h2>
+        <p class="mt-2 text-sm text-slate-600" data-i18n="toolkitSubtitle">
+          Quick field estimators for CCTV storage, Fire Alarm (FAPA) loop &amp; battery sizing, and IP subnetting for NVR/ELV servers.
+        </p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="flex flex-wrap justify-center gap-2 mb-6" role="tablist">
+        <button type="button" data-tab="cctv" class="tool-tab px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-navy text-white shadow-sm border border-navy" data-i18n="tabCctv">
+          CCTV Storage
+        </button>
+        <button type="button" data-tab="fapa" class="tool-tab px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 hover:border-brandBlue border border-slate-200" data-i18n="tabFapa">
+          FAPA Loop &amp; Battery
+        </button>
+        <button type="button" data-tab="ip" class="tool-tab px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 hover:border-brandBlue border border-slate-200" data-i18n="tabIp">
+          IP Subnet Calculator
+        </button>
+      </div>
+
+      <!-- TAB 1: CCTV Storage Calculator -->
+      <div id="panel-cctv" class="tool-panel bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10">
+            <h3 class="text-xl font-extrabold text-navy" data-i18n="calcTitle">CCTV Storage &amp; Bandwidth Estimator</h3>
+            <p class="mt-1.5 text-sm text-slate-600" data-i18n="calcSubtitle">
+              Estimate required NVR hard-drive storage and total network bandwidth based on your camera configuration.
+            </p>
+
+            <div class="mt-6 space-y-5">
+              <div>
+                <div class="flex items-center justify-between text-sm font-semibold text-navy mb-2">
+                  <label for="camCount" data-i18n="calcCamLabel">Number of Cameras</label>
+                  <span id="camCountVal" class="px-2.5 py-0.5 rounded bg-blue-50 text-brandBlue font-bold">16</span>
+                </div>
+                <input id="camCount" type="range" min="1" max="128" step="1" value="16" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer" />
+                <div class="flex justify-between text-xs text-slate-400 mt-1">
+                  <span>1</span><span>32</span><span>64</span><span>96</span><span>128</span>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-navy mb-2" data-i18n="calcResLabel">Camera Resolution</label>
+                <div class="grid grid-cols-4 gap-2">
+                  <button type="button" data-res="2" class="res-btn py-2 px-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700 hover:border-brandBlue transition">2 MP</button>
+                  <button type="button" data-res="4" class="res-btn py-2 px-2 rounded-lg border border-brandBlue bg-blue-50 text-xs sm:text-sm font-semibold text-brandBlue transition">4 MP</button>
+                  <button type="button" data-res="5" class="res-btn py-2 px-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700 hover:border-brandBlue transition">5 MP</button>
+                  <button type="button" data-res="8" class="res-btn py-2 px-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700 hover:border-brandBlue transition">8 MP</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="cctvComp" class="block text-sm font-semibold text-navy mb-1.5" data-i18n="calcCompLabel">Compression</label>
+                  <select id="cctvComp" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue">
+                    <option value="h265p">H.265+ (Smart)</option>
+                    <option value="h265" selected>H.265</option>
+                    <option value="h264">H.264</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="cctvFps" class="block text-sm font-semibold text-navy mb-1.5" data-i18n="calcFpsLabel">Frame Rate (FPS)</label>
+                  <select id="cctvFps" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue">
+                    <option value="10">10 FPS</option>
+                    <option value="15" selected>15 FPS</option>
+                    <option value="20">20 FPS</option>
+                    <option value="25">25 FPS</option>
+                    <option value="30">30 FPS</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="cctvHours" class="block text-sm font-semibold text-navy mb-1.5" data-i18n="calcHoursLabel">Recording Hours / Day</label>
+                  <input id="cctvHours" type="number" min="1" max="24" value="24" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+                </div>
+                <div>
+                  <label for="cctvDays" class="block text-sm font-semibold text-navy mb-1.5" data-i18n="calcDaysLabel">Retention Period (Days)</label>
+                  <input id="cctvDays" type="number" min="1" max="365" value="30" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-navy text-white p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-400" data-i18n="calcResultLabel">Estimated Storage Required</span>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span id="storageResult" class="text-5xl font-extrabold text-amber-400">12.4</span>
+                <span class="text-xl font-bold text-slate-300">TB</span>
+              </div>
+
+              <div class="mt-6 pt-6 border-t border-slate-800 space-y-3 text-sm text-slate-300">
+                <div class="flex justify-between gap-2">
+                  <span data-i18n="calcBwLabel">Est. Total Bandwidth:</span>
+                  <span id="bwResult" class="font-bold text-white">40.0 Mbps</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span data-i18n="calcSuggestLabel">Recommended HDD:</span>
+                  <span id="driveSuggest" class="font-semibold text-amber-300 text-right">2 × 8 TB Surveillance</span>
+                </div>
+              </div>
+
+              <p class="mt-5 text-xs text-slate-400 leading-relaxed" data-i18n="calcDisclaimer">
+                Approximate field estimate. Actual storage varies with scene complexity, lighting, and bitrate mode (CBR/VBR).
+              </p>
+            </div>
+
+            <a href="#contact" class="mt-8 inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-brandBlue hover:bg-blue-700 text-white font-semibold text-sm transition" data-i18n="calcCta">
+              Get Exact BOQ &amp; Quotation
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: FAPA Loop & Battery Calculator -->
+      <div id="panel-fapa" class="tool-panel hidden bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10">
+            <h3 class="text-xl font-extrabold text-navy" data-i18n="fapaTitle">FAPA Loop &amp; Battery Calculator</h3>
+            <p class="mt-1.5 text-sm text-slate-600" data-i18n="fapaSubtitle">
+              Calculate addressable SLC loop load and 24V DC panel battery capacity (with 20% safety factor).
+            </p>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="fapaSmoke" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1" data-i18n="fapaSmokeLabel">Smoke Detectors</label>
+                <input id="fapaSmoke" type="number" min="0" max="2000" value="60" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+              <div>
+                <label for="fapaHeat" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1" data-i18n="fapaHeatLabel">Heat Detectors</label>
+                <input id="fapaHeat" type="number" min="0" max="2000" value="20" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+              <div>
+                <label for="fapaMcp" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1" data-i18n="fapaMcpLabel">Manual Call Points (MCP)</label>
+                <input id="fapaMcp" type="number" min="0" max="500" value="12" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+              <div>
+                <label for="fapaSounder" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1" data-i18n="fapaSounderLabel">Sounders / Strobes</label>
+                <input id="fapaSounder" type="number" min="0" max="500" value="12" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+              <div>
+                <label for="fapaCable" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1" data-i18n="fapaCableLabel">Loop Cable Length (m)</label>
+                <input id="fapaCable" type="number" min="50" max="3000" value="600" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <div>
+                  <label for="fapaStandbyHrs" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1" data-i18n="fapaStandbyLabel">Standby (h)</label>
+                  <input id="fapaStandbyHrs" type="number" min="1" max="96" value="24" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+                </div>
+                <div>
+                  <label for="fapaAlarmHrs" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1" data-i18n="fapaAlarmLabel">Alarm (h)</label>
+                  <input id="fapaAlarmHrs" type="number" min="0.25" max="4" step="0.25" value="0.5" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-navy text-white p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-400" data-i18n="fapaBatteryLabel">Recommended Battery (24V DC)</span>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span id="fapaBattAh" class="text-5xl font-extrabold text-amber-400">6.5</span>
+                <span class="text-xl font-bold text-slate-300">Ah</span>
+              </div>
+
+              <div class="mt-6 pt-6 border-t border-slate-800 space-y-2.5 text-sm text-slate-300">
+                <div class="flex justify-between gap-2">
+                  <span data-i18n="fapaTotalDevLabel">Total Addressable Devices:</span>
+                  <span id="fapaTotalDev" class="font-bold text-white">104</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span data-i18n="fapaLoops127Label">Loops (~127 dev/loop):</span>
+                  <span id="fapaLoops127" class="font-semibold text-amber-300">1 loop</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span data-i18n="fapaLoops250Label">Loops (~250 dev/loop):</span>
+                  <span id="fapaLoops250" class="font-semibold text-white">1 loop</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span data-i18n="fapaStandbyCurrLabel">Standby / Alarm Current:</span>
+                  <span id="fapaCurrSummary" class="font-semibold text-white">194 mA / 914 mA</span>
+                </div>
+              </div>
+
+              <p class="mt-4 text-xs text-slate-400 leading-relaxed" data-i18n="fapaDisclaimer">
+                Includes typical panel quiescent load (150 mA standby / 500 mA alarm) and 20% safety factor (2 × 12V batteries in series). Verify with panel datasheet.
+              </p>
+            </div>
+
+            <a href="#contact" class="mt-6 inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-brandBlue hover:bg-blue-700 text-white font-semibold text-sm transition" data-i18n="calcCta">
+              Get Exact BOQ &amp; Quotation
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: IP Address / Subnet Calculator -->
+      <div id="panel-ip" class="tool-panel hidden bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-6 p-6 sm:p-8 lg:p-10">
+            <h3 class="text-xl font-extrabold text-navy" data-i18n="ipTitle">IP Address / Subnet Calculator</h3>
+            <p class="mt-1.5 text-sm text-slate-600" data-i18n="ipSubtitle">
+              Plan VLANs and IP ranges for CCTV cameras, NVRs, Access Control controllers, and ELV servers.
+            </p>
+
+            <div class="mt-6 space-y-5">
+              <div>
+                <label for="ipInput" class="block text-sm font-semibold text-navy mb-1.5" data-i18n="ipAddrLabel">IP Address (IPv4)</label>
+                <input id="ipInput" type="text" value="192.168.10.1" placeholder="192.168.10.1" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+                <p id="ipError" class="hidden mt-1.5 text-xs font-medium text-red-600" data-i18n="ipInvalid">Please enter a valid IPv4 address (e.g., 192.168.10.1).</p>
+              </div>
+
+              <div>
+                <label for="cidrSelect" class="block text-sm font-semibold text-navy mb-1.5" data-i18n="ipCidrLabel">CIDR / Subnet Prefix</label>
+                <select id="cidrSelect" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-brandBlue">
+                  <option value="16">/16 (255.255.0.0)</option>
+                  <option value="22">/22 (255.255.252.0)</option>
+                  <option value="23">/23 (255.255.254.0)</option>
+                  <option value="24" selected>/24 (255.255.255.0)</option>
+                  <option value="25">/25 (255.255.255.128)</option>
+                  <option value="26">/26 (255.255.255.192)</option>
+                  <option value="27">/27 (255.255.255.224)</option>
+                  <option value="28">/28 (255.255.255.240)</option>
+                  <option value="29">/29 (255.255.255.248)</option>
+                  <option value="30">/30 (255.255.255.252)</option>
+                </select>
+              </div>
+
+              <div class="p-4 rounded-xl bg-blue-50 border border-blue-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <span class="font-bold text-navy" data-i18n="ipTipLabel">ELV Planning Tip:</span>
+                <span id="ipTipText">Standard ELV VLAN (254 usable IPs — great for up to ~244 IP cameras, NVRs &amp; switches).</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 bg-navy text-white p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+            <div class="space-y-3 text-sm">
+              <div class="flex justify-between pb-2.5 border-b border-slate-800">
+                <span class="text-slate-400" data-i18n="ipMaskLabel">Subnet Mask</span>
+                <span id="outMask" class="font-mono font-bold text-amber-400">255.255.255.0</span>
+              </div>
+              <div class="flex justify-between pb-2.5 border-b border-slate-800">
+                <span class="text-slate-400" data-i18n="ipNetLabel">Network Address</span>
+                <span id="outNet" class="font-mono font-semibold text-white">192.168.10.0</span>
+              </div>
+              <div class="flex justify-between pb-2.5 border-b border-slate-800">
+                <span class="text-slate-400" data-i18n="ipBcastLabel">Broadcast Address</span>
+                <span id="outBcast" class="font-mono font-semibold text-white">192.168.10.255</span>
+              </div>
+              <div class="flex justify-between pb-2.5 border-b border-slate-800">
+                <span class="text-slate-400" data-i18n="ipFirstLabel">First Usable Host IP</span>
+                <span id="outFirst" class="font-mono font-semibold text-emerald-400">192.168.10.1</span>
+              </div>
+              <div class="flex justify-between pb-2.5 border-b border-slate-800">
+                <span class="text-slate-400" data-i18n="ipLastLabel">Last Usable Host IP</span>
+                <span id="outLast" class="font-mono font-semibold text-emerald-400">192.168.10.254</span>
+              </div>
+              <div class="flex justify-between pt-1">
+                <span class="text-slate-400" data-i18n="ipTotalLabel">Total / Usable Hosts</span>
+                <span class="font-mono font-bold text-white"><span id="outTotal">256</span> / <span id="outUsable" class="text-amber-300">254</span></span>
+              </div>
+            </div>
+
+            <a href="#contact" class="mt-8 inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-brandBlue hover:bg-blue-700 text-white font-semibold text-sm transition" data-i18n="ipCta">
+              Request Network &amp; VLAN Design
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SITE SURVEY & CONTACT SECTION
+       ========================================================= -->
+  <section id="contact" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left Info -->
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-brandBlue" data-i18n="contactEyebrow">Get In Touch</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy" data-i18n="contactTitle">Request a Free Site Survey</h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="contactSubtitle">
+            Share your building requirements in Bengaluru or anywhere in Karnataka. Our engineering team will respond with a site visit schedule and transparent BOQ.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-4">
+              <div class="w-10 h-10 rounded-lg bg-navy text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 font-medium" data-i18n="contactEmailLabel">Official Email</div>
+                <div class="text-sm font-bold text-navy">info@drevix.in</div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-4">
+              <div class="w-10 h-10 rounded-lg bg-navy text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 font-medium" data-i18n="contactWebLabel">Website</div>
+                <div class="text-sm font-bold text-navy">drevix.in</div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-4">
+              <div class="w-10 h-10 rounded-lg bg-navy text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs text-slate-500 font-medium" data-i18n="contactLocLabel">Service Location</div>
+                <div class="text-sm font-bold text-navy">Bengaluru, Karnataka, India</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form -->
+        <div class="lg:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
+          <form id="surveyForm" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="fName" class="block text-sm font-semibold text-navy mb-1" data-i18n="formNameLabel">Full Name *</label>
+                <input id="fName" type="text" required placeholder="Your name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+              <div>
+                <label for="fCompany" class="block text-sm font-semibold text-navy mb-1" data-i18n="formCompanyLabel">Company / Apartment Name</label>
+                <input id="fCompany" type="text" placeholder="Organization name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="fPhone" class="block text-sm font-semibold text-navy mb-1" data-i18n="formPhoneLabel">Phone / WhatsApp *</label>
+                <input id="fPhone" type="tel" required placeholder="+91 9XXXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue" />
+              </div>
+              <div>
+                <label for="fService" class="block text-sm font-semibold text-navy mb-1" data-i18n="formServiceLabel">Service Interest</label>
+                <select id="fService" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue">
+                  <option>CCTV &amp; Video Surveillance</option>
+                  <option>Fire Alarm &amp; PA Systems (FAPA)</option>
+                  <option>Access Control &amp; Intercom</option>
+                  <option>Networking &amp; Structured Cabling</option>
+                  <option>AMC &amp; Facility Management</option>
+                  <option>Complete ELV Package</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="fMsg" class="block text-sm font-semibold text-navy mb-1" data-i18n="formMsgLabel">Project Details</label>
+              <textarea id="fMsg" rows="4" placeholder="Approximate area, camera count, floors, or site location..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <button type="submit" class="flex-1 py-3 px-5 rounded-xl bg-navy hover:bg-slate-800 text-white font-semibold text-sm transition" data-i18n="formSubmitBtn">
+                Submit Request
+              </button>
+              <button type="button" id="whatsappBtn" class="flex-1 py-3 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition inline-flex items-center justify-center gap-2" data-i18n="formWaBtn">
+                Send via WhatsApp
+              </button>
+            </div>
+
+            <div id="formToast" class="hidden mt-3 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium">
+              Thank you! Your inquiry is ready. We will contact you shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="bg-navy text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="text-center sm:text-left">
+        <div class="text-white font-bold">Drevix Solutions Private Limited</div>
+        <div class="text-xs mt-1">© 2026 Drevix Solutions Private Limited • Bengaluru, Karnataka</div>
+      </div>
+      <div class="flex flex-wrap justify-center gap-5 text-xs font-medium">
+        <a href="#systems" class="hover:text-white transition" data-i18n="navSystems">Systems</a>
+        <a href="#process" class="hover:text-white transition" data-i18n="navProcess">Process</a>
+        <a href="#calculator" class="hover:text-white transition" data-i18n="navTools">Engineering Tools</a>
+        <a href="#contact" class="hover:text-white transition" data-i18n="navContact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       SCRIPTS
+       ========================================================= -->
+  <script>
+    const translations = {
+      en: {
+        navSystems: "Systems",
+        navProcess: "Process",
+        navTools: "Engineering Tools",
+        navContact: "Contact",
+        navCta: "Request Site Survey",
+        heroBadge: "Bengaluru & Karnataka • ELV & Facility Management",
+        heroTitle: "Integrated ELV Systems & Reliable Facility Management",
+        heroSubtitle: "End-to-end engineering, supply, installation, and SLA-backed maintenance for CCTV, Fire Alarm (FAPA), Access Control, and Structured Networking across offices, apartments, warehouses, and commercial campuses.",
+        heroCtaPrimary: "Request Site Survey",
+        heroCtaSecondary: "Explore Tools",
+        metric1Label: "Core ELV Systems",
+        metric2Label: "Single-Team Delivery",
+        metric3Label: "Bengaluru & Karnataka Coverage",
+        systemsEyebrow: "Core Systems",
+        systemsTitle: "Complete Low-Voltage Engineering",
+        systemsSubtitle: "Vendor-neutral design and installation tailored for reliability, safety compliance, and easy long-term servicing.",
+        sys1Title: "CCTV & Video Surveillance",
+        sys1Desc: "IP cameras (2MP–8MP), NVR/VMS servers, AI motion analytics, remote mobile viewing, and clean conduit cabling.",
+        sys2Title: "Fire Alarm & PA Systems",
+        sys2Desc: "Addressable & conventional FAPA panels, smoke/heat detectors, MCPs, hooters, and voice evacuation built to NFPA/IS norms.",
+        sys3Title: "Access Control & Intercom",
+        sys3Desc: "Biometric & RFID attendance, electromagnetic door locks, flap barriers/turnstiles, and IP video door phones.",
+        sys4Title: "Networking & Structured Cabling",
+        sys4Desc: "Cat6/Cat6A and optical fiber backbones, PoE switches, enterprise Wi-Fi, VLAN segmentation, and tidy server rack dressing.",
+        sys5Title: "AMC & Facility Management",
+        sys5Desc: "Preventive & corrective maintenance contracts (Comprehensive & Non-Comprehensive), scheduled health checks, spare-part support, and rapid SLA response for commercial offices and residential communities.",
+        processEyebrow: "How We Work",
+        processTitle: "3 Stages, One Team",
+        processSubtitle: "Zero handoff gaps between planning, execution, and long-term uptime.",
+        stage1Title: "Design & BOQ",
+        stage1Desc: "Site survey, coverage mapping, cable routing plans, and transparent vendor-neutral Bill of Quantities.",
+        stage2Title: "Supply, Install & Commission",
+        stage2Desc: "Clean installation, labeling, testing, IP/VLAN configuration, handover documentation, and staff training.",
+        stage3Title: "AMC & Ongoing Support",
+        stage3Desc: "Preventive visits, firmware updates, fault diagnosis, and dedicated support to keep systems running 24/7.",
+        calcEyebrow: "Free Engineering Tools",
+        toolkitTitle: "ELV Engineering Calculators",
+        toolkitSubtitle: "Quick field estimators for CCTV storage, Fire Alarm (FAPA) loop & battery sizing, and IP subnetting for NVR/ELV servers.",
+        tabCctv: "CCTV Storage",
+        tabFapa: "FAPA Loop & Battery",
+        tabIp: "IP Subnet Calculator",
+        calcTitle: "CCTV Storage & Bandwidth Estimator",
+        calcSubtitle: "Estimate required NVR hard-drive storage and total network bandwidth based on your camera configuration.",
+        calcCamLabel: "Number of Cameras",
+        calcResLabel: "Camera Resolution",
+        calcCompLabel: "Compression",
+        calcFpsLabel: "Frame Rate (FPS)",
+        calcHoursLabel: "Recording Hours / Day",
+        calcDaysLabel: "Retention Period (Days)",
+        calcResultLabel: "Estimated Storage Required",
+        calcBwLabel: "Est. Total Bandwidth:",
+        calcSuggestLabel: "Recommended HDD:",
+        calcDisclaimer: "Approximate field estimate. Actual storage varies with scene complexity, lighting, and bitrate mode (CBR/VBR).",
+        calcCta: "Get Exact BOQ & Quotation",
+        fapaTitle: "FAPA Loop & Battery Calculator",
+        fapaSubtitle: "Calculate addressable SLC loop load and 24V DC panel battery capacity (with 20% safety factor).",
+        fapaSmokeLabel: "Smoke Detectors",
+        fapaHeatLabel: "Heat Detectors",
+        fapaMcpLabel: "Manual Call Points (MCP)",
+        fapaSounderLabel: "Sounders / Strobes",
+        fapaCableLabel: "Loop Cable Length (m)",
+        fapaStandbyLabel: "Standby (h)",
+        fapaAlarmLabel: "Alarm (h)",
+        fapaBatteryLabel: "Recommended Battery (24V DC)",
+        fapaTotalDevLabel: "Total Addressable Devices:",
+        fapaLoops127Label: "Loops (~127 dev/loop):",
+        fapaLoops250Label: "Loops (~250 dev/loop):",
+        fapaStandbyCurrLabel: "Standby / Alarm Current:",
+        fapaDisclaimer: "Includes typical panel quiescent load (150 mA standby / 500 mA alarm) and 20% safety factor (2 × 12V batteries in series). Verify with panel datasheet.",
+        ipTitle: "IP Address / Subnet Calculator",
+        ipSubtitle: "Plan VLANs and IP ranges for CCTV cameras, NVRs, Access Control controllers, and ELV servers.",
+        ipAddrLabel: "IP Address (IPv4)",
+        ipInvalid: "Please enter a valid IPv4 address (e.g., 192.168.10.1).",
+        ipCidrLabel: "CIDR / Subnet Prefix",
+        ipTipLabel: "ELV Planning Tip:",
+        ipMaskLabel: "Subnet Mask",
+        ipNetLabel: "Network Address",
+        ipBcastLabel: "Broadcast Address",
+        ipFirstLabel: "First Usable Host IP",
+        ipLastLabel: "Last Usable Host IP",
+        ipTotalLabel: "Total / Usable Hosts",
+        ipCta: "Request Network & VLAN Design",
+        contactEyebrow: "Get In Touch",
+        contactTitle: "Request a Free Site Survey",
+        contactSubtitle: "Share your building requirements in Bengaluru or anywhere in Karnataka. Our engineering team will respond with a site visit schedule and transparent BOQ.",
+        contactEmailLabel: "Official Email",
+        contactWebLabel: "Website",
+        contactLocLabel: "Service Location",
+        formNameLabel: "Full Name *",
+        formCompanyLabel: "Company / Apartment Name",
+        formPhoneLabel: "Phone / WhatsApp *",
+        formServiceLabel: "Service Interest",
+        formMsgLabel: "Project Details",
+        formSubmitBtn: "Submit Request",
+        formWaBtn: "Send via WhatsApp"
+      },
+      hi: {
+        navSystems: "सिस्टम्स",
+        navProcess: "प्रक्रिया",
+        navTools: "इंजीनियरिंग टूल्स",
+        navContact: "संपर्क",
+        navCta: "साइट सर्वे बुक करें",
+        heroBadge: "बेंगलुरु और कर्नाटक • ELV और फैसिलिटी मैनेजमेंट",
+        heroTitle: "एकीकृत ELV सिस्टम और विश्वसनीय फैसिलिटी मैनेजमेंट",
+        heroSubtitle: "ऑफिस, अपार्टमेंट, वेयरहाउस और कमर्शियल कैंपस के लिए CCTV, फायर अलार्म (FAPA), एक्सेस कंट्रोल और नेटवर्किंग की डिज़ाइन, सप्लाई, इंस्टॉलेशन और AMC सेवाएं।",
+        heroCtaPrimary: "साइट सर्वे बुक करें",
+        heroCtaSecondary: "टूल्स देखें",
+        metric1Label: "मुख्य ELV सिस्टम",
+        metric2Label: "एक ही टीम द्वारा डिलीवरी",
+        metric3Label: "बेंगलुरु और कर्नाटक सेवा",
+        systemsEyebrow: "मुख्य सिस्टम्स",
+        systemsTitle: "संपूर्ण लो-वोल्टेज इंजीनियरिंग",
+        systemsSubtitle: "सुरक्षा मानकों, भरोसेमंद परफॉर्मेंस और आसान मेंटेनेंस के लिए तैयार समाधान।",
+        sys1Title: "CCTV और वीडियो सर्विलांस",
+        sys1Desc: "IP कैमरे (2MP–8MP), NVR/VMS सर्वर, AI एनालिटिक्स, मोबाइल व्यूइंग और साफ-सुथरी वायरिंग।",
+        sys2Title: "फायर अलार्म और PA सिस्टम",
+        sys2Desc: "NFPA/IS मानकों के अनुसार एड्रेसेबल FAPA पैनल, स्मोक/हीट डिटेक्टर, MCP, हूटर और वॉइस इवेक्यूएशन।",
+        sys3Title: "एक्सेस कंट्रोल और इंटरकॉम",
+        sys3Desc: "बायोमेट्रिक और RFID अटेंडेंस, डोर लॉक, टर्नस्टाइल/फ्लैप बैरियर और IP वीडियो डोर फोन।",
+        sys4Title: "नेटवर्किंग और स्ट्रक्चर्ड केबलिंग",
+        sys4Desc: "Cat6/Cat6A और फाइबर केबलिंग, PoE स्विच, एंटरप्राइज़ Wi-Fi, VLAN और सर्वर रैक सेटअप।",
+        sys5Title: "AMC और फैसिलिटी मैनेजमेंट",
+        sys5Desc: "प्रिवेंटिव और करेक्टिव मेंटेनेंस कॉन्ट्रैक्ट, नियमित जांच, स्पेयर-पार्ट सपोर्ट और तेज़ SLA सेवा।",
+        processEyebrow: "हम कैसे काम करते हैं",
+        processTitle: "3 चरण, एक टीम",
+        processSubtitle: "प्लानिंग से लेकर इंस्टॉलेशन और AMC तक कोई गैप नहीं।",
+        stage1Title: "डिज़ाइन और BOQ",
+        stage1Desc: "साइट सर्वे, कैमरा कवरेज मैपिंग, केबल रूटिंग और पारदर्शी BOQ।",
+        stage2Title: "सप्लाई, इंस्टॉल और कमीशनिंग",
+        stage2Desc: "साफ इंस्टॉलेशन, लेबलिंग, टेस्टिंग, IP/VLAN सेटअप और स्टाफ ट्रेनिंग।",
+        stage3Title: "AMC और निरंतर सपोर्ट",
+        stage3Desc: "नियमित विज़िट, फर्मवेयर अपडेट और 24/7 सिस्टम अपटाइम के लिए सपोर्ट।",
+        calcEyebrow: "फ्री इंजीनियरिंग टूल्स",
+        toolkitTitle: "ELV इंजीनियरिंग कैलकुलेटर",
+        toolkitSubtitle: "CCTV स्टोरेज, फायर अलार्म (FAPA) लूप और बैटरी साइज़िंग, और NVR/ELV सर्वर IP सबनेटिंग के लिए त्वरित अनुमान।",
+        tabCctv: "CCTV स्टोरेज",
+        tabFapa: "FAPA लूप और बैटरी",
+        tabIp: "IP सबनेट कैलकुलेटर",
+        calcTitle: "CCTV स्टोरेज और बैंडविड्थ कैलकुलेटर",
+        calcSubtitle: "अपने कैमरा सेटअप के आधार पर आवश्यक NVR हार्ड-ड्राइव स्टोरेज और नेटवर्क बैंडविड्थ का अनुमान लगाएं।",
+        calcCamLabel: "कैमरों की संख्या",
+        calcResLabel: "कैमरा रेज़ोल्यूशन",
+        calcCompLabel: "कम्प्रेशन",
+        calcFpsLabel: "फ्रेम रेट (FPS)",
+        calcHoursLabel: "रिकॉर्डिंग घंटे / दिन",
+        calcDaysLabel: "रिकॉर्डिंग दिन (Retention)",
+        calcResultLabel: "अनुमानित स्टोरेज आवश्यकता",
+        calcBwLabel: "कुल अनुमानित बैंडविड्थ:",
+        calcSuggestLabel: "सुझाया गया HDD सेटअप:",
+        calcDisclaimer: "लगभग अनुमान। वास्तविक स्टोरेज लाइटिंग, मोशन और बिटरेट मोड (CBR/VBR) के अनुसार बदल सकता है।",
+        calcCta: "सटीक BOQ और कोटेशन प्राप्त करें",
+        fapaTitle: "FAPA लूप और बैटरी कैलकुलेटर",
+        fapaSubtitle: "एड्रेसेबल SLC लूप लोड और 24V DC पैनल बैटरी क्षमता (20% सेफ्टी फैक्टर सहित) की गणना करें।",
+        fapaSmokeLabel: "स्मोक डिटेक्टर",
+        fapaHeatLabel: "हीट डिटेक्टर",
+        fapaMcpLabel: "मैनुअल कॉल पॉइंट (MCP)",
+        fapaSounderLabel: "साउंडर / स्ट्रोब",
+        fapaCableLabel: "लूप केबल लंबाई (m)",
+        fapaStandbyLabel: "स्टैंडबाय (घंटे)",
+        fapaAlarmLabel: "अलार्म (घंटे)",
+        fapaBatteryLabel: "सुझाई गई बैटरी (24V DC)",
+        fapaTotalDevLabel: "कुल एड्रेसेबल डिवाइस:",
+        fapaLoops127Label: "लूप (~127 डिवाइस/लूप):",
+        fapaLoops250Label: "लूप (~250 डिवाइस/लूप):",
+        fapaStandbyCurrLabel: "स्टैंडबाय / अलार्म करंट:",
+        fapaDisclaimer: "इसमें सामान्य पैनल लोड (150 mA स्टैंडबाय / 500 mA अलार्म) और 20% सेफ्टी फैक्टर शामिल है (2 × 12V बैटरी सीरीज़ में)।",
+        ipTitle: "IP एड्रेस / सबनेट कैलकुलेटर",
+        ipSubtitle: "CCTV कैमरे, NVR, एक्सेस कंट्रोल और ELV सर्वर के लिए VLAN और IP रेंज प्लान करें।",
+        ipAddrLabel: "IP एड्रेस (IPv4)",
+        ipInvalid: "कृपया सही IPv4 एड्रेस डालें (जैसे 192.168.10.1)।",
+        ipCidrLabel: "CIDR / सबनेट प्रीफिक्स",
+        ipTipLabel: "ELV प्लानिंग टिप:",
+        ipMaskLabel: "सबनेट मास्क",
+        ipNetLabel: "नेटवर्क एड्रेस",
+        ipBcastLabel: "ब्रॉडकास्ट एड्रेस",
+        ipFirstLabel: "पहला यूज़ेबल होस्ट IP",
+        ipLastLabel: "अंतिम यूज़ेबल होस्ट IP",
+        ipTotalLabel: "कुल / यूज़ेबल होस्ट",
+        ipCta: "नेटवर्क और VLAN डिज़ाइन मांगें",
+        contactEyebrow: "संपर्क करें",
+        contactTitle: "फ्री साइट सर्वे के लिए अनुरोध करें",
+        contactSubtitle: "बेंगलुरु या कर्नाटक में अपने प्रोजेक्ट की जानकारी साझा करें। हमारी टीम जल्द संपर्क करेगी।",
+        contactEmailLabel: "आधिकारिक ईमेल",
+        contactWebLabel: "वेबसाइट",
+        contactLocLabel: "सेवा क्षेत्र",
+        formNameLabel: "पूरा नाम *",
+        formCompanyLabel: "कंपनी / अपार्टमेंट का नाम",
+        formPhoneLabel: "फोन / व्हाट्सएप *",
+        formServiceLabel: "आवश्यक सेवा",
+        formMsgLabel: "प्रोजेक्ट विवरण",
+        formSubmitBtn: "अनुरोध भेजें",
+        formWaBtn: "WhatsApp पर भेजें"
+      },
+      kn: {
+        navSystems: "ಸಿಸ್ಟಮ್ಸ್",
+        navProcess: "ಪ್ರಕ್ರಿಯೆ",
+        navTools: "ಎಂಜಿನಿಯರಿಂಗ್ ಟೂಲ್ಸ್",
+        navContact: "ಸಂಪರ್ಕಿಸಿ",
+        navCta: "ಸೈಟ್ ಸರ್ವೆ ವಿನಂತಿಸಿ",
+        heroBadge: "ಬೆಂಗಳೂರು & ಕರ್ನಾಟಕ • ELV & ಫೆಸಿಲಿಟಿ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್",
+        heroTitle: "ಸಮಗ್ರ ELV ಸಿಸ್ಟಮ್ಸ್ ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಫೆಸಿಲಿಟಿ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್",
+        heroSubtitle: "ಆಫೀಸ್, ಅಪಾರ್ಟ್‌ಮೆಂಟ್, ವೇರ್‌ಹೌಸ್ ಮತ್ತು ಕಮರ್ಷಿಯಲ್ ಕ್ಯಾಂಪಸ್‌ಗಳಿಗಾಗಿ CCTV, ಫೈರ್ ಅಲಾರ್ಮ್ (FAPA), ಆಕ್ಸೆಸ್ ಕಂಟ್ರೋಲ್ ಮತ್ತು ನೆಟ್‌ವರ್ಕಿಂಗ್ ವಿನ್ಯಾಸ, ಅಳವಡಿಕೆ ಮತ್ತು AMC ಸೇವೆಗಳು.",
+        heroCtaPrimary: "ಸೈಟ್ ಸರ್ವೆ ವಿನಂತಿಸಿ",
+        heroCtaSecondary: "ಟೂಲ್ಸ್ ನೋಡಿ",
+        metric1Label: "ಪ್ರಮುಖ ELV ಸಿಸ್ಟಮ್ಸ್",
+        metric2Label: "ಒಂದೇ ತಂಡದಿಂದ ವಿತರಣೆ",
+        metric3Label: "ಬೆಂಗಳೂರು & ಕರ್ನಾಟಕ ಸೇವೆ",
+        systemsEyebrow: "ಪ್ರಮುಖ ಸಿಸ್ಟಮ್ಸ್",
+        systemsTitle: "ಸಂಪೂರ್ಣ ಲೋ-ವೋಲ್ಟೇಜ್ ಎಂಜಿನಿಯರಿಂಗ್",
+        systemsSubtitle: "ಸುರಕ್ಷತೆ, ದೀರ್ಘಕಾಲೀನ ವಿಶ್ವಾಸಾರ್ಹತೆ ಮತ್ತು ಸುಲಭ ನಿರ್ವಹಣೆಗಾಗಿ ರೂಪಿಸಲಾದ ಪರಿಹಾರಗಳು.",
+        sys1Title: "CCTV & ವೀಡಿಯೊ ಸರ್ವೆಲೆನ್ಸ್",
+        sys1Desc: "IP ಕ್ಯಾಮೆರಾಗಳು (2MP–8MP), NVR/VMS ಸರ್ವರ್‌ಗಳು, AI ಅನಾಲಿಟಿಕ್ಸ್ ಮತ್ತು ಮೊಬೈಲ್ ವೀಕ್ಷಣೆ.",
+        sys2Title: "ಫೈರ್ ಅಲಾರ್ಮ್ & PA ಸಿಸ್ಟಮ್ಸ್",
+        sys2Desc: "NFPA/IS ಮಾನದಂಡದಂತೆ ಅಡ್ರೆಸಬಲ್ FAPA ಪ್ಯಾನಲ್‌ಗಳು, ಸ್ಮೋಕ್/ಹೀಟ್ ಡಿಟೆಕ್ಟರ್, MCP ಮತ್ತು ಸೌಂಡರ್‌ಗಳು.",
+        sys3Title: "ಆಕ್ಸೆಸ್ ಕಂಟ್ರೋಲ್ & ಇಂಟರ್‌ಕಾಮ್",
+        sys3Desc: "ಬಯೋಮೆಟ್ರಿಕ್ & RFID ಹಾಜರಾತಿ, ಡೋರ್ ಲಾಕ್‌ಗಳು, ಟರ್ನ್‌ಸ್ಟೈಲ್ ಮತ್ತು IP ವೀಡಿಯೊ ಡೋರ್ ಫೋನ್.",
+        sys4Title: "ನೆಟ್‌ವರ್ಕಿಂಗ್ & ಕೇಬಲಿಂಗ್",
+        sys4Desc: "Cat6/Cat6A ಮತ್ತು ಫೈಬರ್ ಕೇಬಲಿಂಗ್, PoE ಸ್ವಿಚ್‌ಗಳು, ಎಂಟರ್‌ಪ್ರೈಸ್ Wi-Fi ಮತ್ತು ಸರ್ವರ್ ರ್ಯಾಕ್.",
+        sys5Title: "AMC & ಫೆಸಿಲಿಟಿ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್",
+        sys5Desc: "ಪ್ರಿವೆಂಟಿವ್ & ಕರೆಕ್ಟಿವ್ ನಿರ್ವಹಣೆ ಒಪ್ಪಂದಗಳು, ನಿಯಮಿತ ತಪಾಸಣೆ ಮತ್ತು ತ್ವರಿತ SLA ಬೆಂಬಲ.",
+        processEyebrow: "ನಮ್ಮ ಕಾರ್ಯವಿಧಾನ",
+        processTitle: "3 ಹಂತಗಳು, ಒಂದೇ ತಂಡ",
+        processSubtitle: "ಯೋಜನೆಯಿಂದ ಅಳವಡಿಕೆ ಮತ್ತು AMC ವರೆಗೆ ನಿರಂತರ ಸೇವೆ.",
+        stage1Title: "ವಿನ್ಯಾಸ & BOQ",
+        stage1Desc: "ಸೈಟ್ ಸರ್ವೆ, ಕವರೇಜ್ ಮ್ಯಾಪಿಂಗ್ ಮತ್ತು ಪಾರದರ್ಶಕ BOQ.",
+        stage2Title: "ಸಪ್ಲೈ, ಅಳವಡಿಕೆ & ಟೆಸ್ಟಿಂಗ್",
+        stage2Desc: "ಶುಚಿಯಾದ ಅಳವಡಿಕೆ, ಲೇಬಲಿಂಗ್, IP/VLAN ಕಾನ್ಫಿಗರೇಶನ್ ಮತ್ತು ತರಬೇತಿ.",
+        stage3Title: "AMC & ನಿರಂತರ ಬೆಂಬಲ",
+        stage3Desc: "ನಿಯಮಿತ ಭೇಟಿ, ಫರ್ಮ್‌ವೇರ್ ಅಪ್‌ಡೇಟ್ ಮತ್ತು 24/7 ಬೆಂಬಲ.",
+        calcEyebrow: "ಉಚಿತ ಎಂಜಿನಿಯರಿಂಗ್ ಸಾಧನಗಳು",
+        toolkitTitle: "ELV ಎಂಜಿನಿಯರಿಂಗ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ಗಳು",
+        toolkitSubtitle: "CCTV ಸ್ಟೋರೇಜ್, ಫೈರ್ ಅಲಾರ್ಮ್ (FAPA) ಲೂಪ್ & ಬ್ಯಾಟರಿ ಮತ್ತು NVR/ELV ಸರ್ವರ್ IP ಸಬ್‌ನೆಟಿಂಗ್‌ಗಾಗಿ ತ್ವರಿತ ಅಂದಾಜು.",
+        tabCctv: "CCTV ಸ್ಟೋರೇಜ್",
+        tabFapa: "FAPA ಲೂಪ್ & ಬ್ಯಾಟರಿ",
+        tabIp: "IP ಸಬ್‌ನೆಟ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
+        calcTitle: "CCTV ಸ್ಟೋರೇಜ್ & ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
+        calcSubtitle: "ನಿಮ್ಮ ಕ್ಯಾಮೆರಾ ಸೆಟಪ್ ಆಧರಿಸಿ ಅಗತ್ಯವಿರುವ NVR ಹಾರ್ಡ್-ಡ್ರೈವ್ ಸ್ಟೋರೇಜ್ ಮತ್ತು ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಅಂದಾಜು ಮಾಡಿ.",
+        calcCamLabel: "ಕ್ಯಾಮೆರಾಗಳ ಸಂಖ್ಯೆ",
+        calcResLabel: "ಕ್ಯಾಮೆರಾ ರೆಸಲ್ಯೂಶನ್",
+        calcCompLabel: "ಕಂಪ್ರೆಷನ್",
+        calcFpsLabel: "ಫ್ರೇಮ್ ರೇಟ್ (FPS)",
+        calcHoursLabel: "ರೆಕಾರ್ಡಿಂಗ್ ಗಂಟೆಗಳು / ದಿನ",
+        calcDaysLabel: "ರೆಕಾರ್ಡಿಂಗ್ ದಿನಗಳು",
+        calcResultLabel: "ಅಂದಾಜು ಸ್ಟೋರೇಜ್ ಅಗತ್ಯ",
+        calcBwLabel: "ಒಟ್ಟು ಅಂದಾಜು ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್:",
+        calcSuggestLabel: "ಶಿಫಾರಸು ಮಾಡಿದ HDD:",
+        calcDisclaimer: "ಅಂದಾಜು ಲೆಕ್ಕಾಚಾರ. ನೈಜ ಸ್ಟೋರೇಜ್ ಬೆಳಕು, ಚಲನೆ ಮತ್ತು ಬಿಟ್‌ರೇಟ್ ಮೋಡ್ (CBR/VBR) ಆಧರಿಸಿ ಬದಲಾಗಬಹುದು.",
+        calcCta: "ನಿಖರವಾದ BOQ ಮತ್ತು ಕೊಟೇಶನ್ ಪಡೆಯಿರಿ",
+        fapaTitle: "FAPA ಲೂಪ್ & ಬ್ಯಾಟರಿ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
+        fapaSubtitle: "ಅಡ್ರೆಸಬಲ್ SLC ಲೂಪ್ ಲೋಡ್ ಮತ್ತು 24V DC ಪ್ಯಾನಲ್ ಬ್ಯಾಟರಿ ಸಾಮರ್ಥ್ಯ (20% ಸೇಫ್ಟಿ ಫ್ಯಾಕ್ಟರ್ ಸಹಿತ) ಲೆಕ್ಕ ಹಾಕಿ.",
+        fapaSmokeLabel: "ಸ್ಮೋಕ್ ಡಿಟೆಕ್ಟರ್‌ಗಳು",
+        fapaHeatLabel: "ಹೀಟ್ ಡಿಟೆಕ್ಟರ್‌ಗಳು",
+        fapaMcpLabel: "ಮ್ಯಾನುಯಲ್ ಕಾಲ್ ಪಾಯಿಂಟ್ (MCP)",
+        fapaSounderLabel: "ಸೌಂಡರ್ / ಸ್ಟ್ರೋಬ್",
+        fapaCableLabel: "ಲೂಪ್ ಕೇಬಲ್ ಉದ್ದ (m)",
+        fapaStandbyLabel: "ಸ್ಟ್ಯಾಂಡ್‌ಬೈ (ಗಂ)",
+        fapaAlarmLabel: "ಅಲಾರ್ಮ್ (ಗಂ)",
+        fapaBatteryLabel: "ಶಿಫಾರಸು ಮಾಡಿದ ಬ್ಯಾಟರಿ (24V DC)",
+        fapaTotalDevLabel: "ಒಟ್ಟು ಅಡ್ರೆಸಬಲ್ ಸಾಧನಗಳು:",
+        fapaLoops127Label: "ಲೂಪ್‌ಗಳು (~127 ಸಾಧನ/ಲೂಪ್):",
+        fapaLoops250Label: "ಲೂಪ್‌ಗಳು (~250 ಸಾಧನ/ಲೂಪ್):",
+        fapaStandbyCurrLabel: "ಸ್ಟ್ಯಾಂಡ್‌ಬೈ / ಅಲಾರ್ಮ್ ಕರೆಂಟ್:",
+        fapaDisclaimer: "ಸಾಮಾನ್ಯ ಪ್ಯಾನಲ್ ಲೋಡ್ (150 mA ಸ್ಟ್ಯಾಂಡ್‌ಬೈ / 500 mA ಅಲಾರ್ಮ್) ಮತ್ತು 20% ಸೇಫ್ಟಿ ಫ್ಯಾಕ್ಟರ್ ಒಳಗೊಂಡಿದೆ.",
+        ipTitle: "IP ವಿಳಾಸ / ಸಬ್‌ನೆಟ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
+        ipSubtitle: "CCTV ಕ್ಯಾಮೆರಾ, NVR, ಆಕ್ಸೆಸ್ ಕಂಟ್ರೋಲ್ ಮತ್ತು ELV ಸರ್ವರ್‌ಗಳಿಗಾಗಿ VLAN ಮತ್ತು IP ರೇಂಜ್ ಪ್ಲಾನ್ ಮಾಡಿ.",
+        ipAddrLabel: "IP ವಿಳಾಸ (IPv4)",
+        ipInvalid: "ದಯವಿಟ್ಟು ಸರಿಯಾದ IPv4 ವಿಳಾಸ ನಮೂದಿಸಿ (ಉದಾ: 192.168.10.1).",
+        ipCidrLabel: "CIDR / ಸಬ್‌ನೆಟ್ ಪ್ರಿಫಿಕ್ಸ್",
+        ipTipLabel: "ELV ಪ್ಲಾನಿಂಗ್ ಟಿಪ್:",
+        ipMaskLabel: "ಸಬ್‌ನೆಟ್ ಮಾಸ್ಕ್",
+        ipNetLabel: "ನೆಟ್‌ವರ್ಕ್ ವಿಳಾಸ",
+        ipBcastLabel: "ಬ್ರಾಡ್‌ಕಾಸ್ಟ್ ವಿಳಾಸ",
+        ipFirstLabel: "ಮೊದಲ ಉಪಯುಕ್ತ ಹೋಸ್ಟ್ IP",
+        ipLastLabel: "ಕೊನೆಯ ಉಪಯುಕ್ತ ಹೋಸ್ಟ್ IP",
+        ipTotalLabel: "ಒಟ್ಟು / ಉಪಯುಕ್ತ ಹೋಸ್ಟ್‌ಗಳು",
+        ipCta: "ನೆಟ್‌ವರ್ಕ್ & VLAN ವಿನ್ಯಾಸ ವಿನಂತಿಸಿ",
+        contactEyebrow: "ಸಂಪರ್ಕಿಸಿ",
+        contactTitle: "ಉಚಿತ ಸೈಟ್ ಸರ್ವೆ ವಿನಂತಿಸಿ",
+        contactSubtitle: "ಬೆಂಗಳೂರು ಅಥವಾ ಕರ್ನಾಟಕದ ಯಾವುದೇ ಭಾಗದಲ್ಲಿನ ನಿಮ್ಮ ಯೋಜನೆಯ ವಿವರಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+        contactEmailLabel: "ಅಧಿಕೃತ ಇಮೇಲ್",
+        contactWebLabel: "ವೆಬ್‌ಸೈಟ್",
+        contactLocLabel: "ಸೇವಾ ಪ್ರದೇಶ",
+        formNameLabel: "ಪೂರ್ಣ ಹೆಸರು *",
+        formCompanyLabel: "ಕಂಪನಿ / ಅಪಾರ್ಟ್‌ಮೆಂಟ್ ಹೆಸರು",
+        formPhoneLabel: "ಫೋನ್ / ವಾಟ್ಸಾಪ್ *",
+        formServiceLabel: "ಅಗತ್ಯವಿರುವ ಸೇವೆ",
+        formMsgLabel: "ಯೋಜನೆಯ ವಿವರಗಳು",
+        formSubmitBtn: "ವಿನಂತಿ ಸಲ್ಲಿಸಿ",
+        formWaBtn: "WhatsApp ಮೂಲಕ ಕಳುಹಿಸಿ"
+      }
+    };
+
+    let currentLang = 'en';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const dict = translations[lang];
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        if (btn.dataset.lang === lang) {
+          btn.className = 'lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition bg-navy text-white shadow-sm';
+        } else {
+          btn.className = 'lang-btn px-2.5 py-1 rounded-lg text-xs font-bold transition text-slate-700 hover:text-navy';
+        }
+      });
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    // Tool Tabs
+    document.querySelectorAll('.tool-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.tab;
+        document.querySelectorAll('.tool-tab').forEach(t => {
+          t.className = 'tool-tab px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-white text-slate-700 hover:border-brandBlue border border-slate-200';
+        });
+        tab.className = 'tool-tab px-4 py-2.5 rounded-xl text-sm font-semibold transition bg-navy text-white shadow-sm border border-navy';
+
+        document.querySelectorAll('.tool-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById('panel-' + target).classList.remove('hidden');
+      });
+    });
+
+    // CCTV Calculator
+    const camCountInput = document.getElementById('camCount');
+    const camCountVal = document.getElementById('camCountVal');
+    const cctvComp = document.getElementById('cctvComp');
+    const cctvFps = document.getElementById('cctvFps');
+    const cctvHours = document.getElementById('cctvHours');
+    const cctvDays = document.getElementById('cctvDays');
+    const storageResult = document.getElementById('storageResult');
+    const bwResult = document.getElementById('bwResult');
+    const driveSuggest = document.getElementById('driveSuggest');
+
+    let selectedRes = 4;
+    const baseBitrateMap = { 2: 1.5, 4: 2.5, 5: 3.2, 8: 4.5 };
+    const compFactorMap = { h265p: 0.65, h265: 1.0, h264: 1.8 };
+
+    function calculateStorage() {
+      const cams = Math.max(1, parseInt(camCountInput.value, 10) || 1);
+      const fps = parseInt(cctvFps.value, 10) || 15;
+      const hrs = Math.min(24, Math.max(1, parseFloat(cctvHours.value) || 24));
+      const days = Math.max(1, parseInt(cctvDays.value, 10) || 30);
+
+      camCountVal.textContent = cams;
+
+      const mbpsPerCam = baseBitrateMap[selectedRes] * compFactorMap[cctvComp.value] * (fps / 15);
+      const totalMbps = mbpsPerCam * cams;
+      const tb = (totalMbps / 8) * (hrs * 3600) * days / 1000000;
+
+      storageResult.textContent = tb.toFixed(1);
+      bwResult.textContent = totalMbps.toFixed(1) + ' Mbps';
+
+      if (tb <= 4) {
+        driveSuggest.textContent = "1 × 4 TB Surveillance";
+      } else if (tb <= 8) {
+        driveSuggest.textContent = "1 × 8 TB Surveillance";
+      } else {
+        driveSuggest.textContent = `${Math.ceil(tb / 8)} × 8 TB Surveillance`;
+      }
+    }
+
+    [camCountInput, cctvComp, cctvFps, cctvHours, cctvDays].forEach(el => {
+      el.addEventListener('input', calculateStorage);
+      el.addEventListener('change', calculateStorage);
+    });
+
+    document.querySelectorAll('.res-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectedRes = parseInt(btn.dataset.res, 10);
+        document.querySelectorAll('.res-btn').forEach(b => {
+          b.className = 'res-btn py-2 px-2 rounded-lg border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700 hover:border-brandBlue transition';
+        });
+        btn.className = 'res-btn py-2 px-2 rounded-lg border border-brandBlue bg-blue-50 text-xs sm:text-sm font-semibold text-brandBlue transition';
+        calculateStorage();
+      });
+    });
+
+    calculateStorage();
+
+    // FAPA Calculator
+    const fapaInputs = ['fapaSmoke', 'fapaHeat', 'fapaMcp', 'fapaSounder', 'fapaCable', 'fapaStandbyHrs', 'fapaAlarmHrs'];
+    function calculateFapa() {
+      const smoke = Math.max(0, parseInt(document.getElementById('fapaSmoke').value, 10) || 0);
+      const heat = Math.max(0, parseInt(document.getElementById('fapaHeat').value, 10) || 0);
+      const mcp = Math.max(0, parseInt(document.getElementById('fapaMcp').value, 10) || 0);
+      const sounder = Math.max(0, parseInt(document.getElementById('fapaSounder').value, 10) || 0);
+      const standbyHrs = Math.max(1, parseFloat(document.getElementById('fapaStandbyHrs').value) || 24);
+      const alarmHrs = Math.max(0.25, parseFloat(document.getElementById('fapaAlarmHrs').value) || 0.5);
+
+      const totalDevices = smoke + heat + mcp + sounder;
+      const loops127 = Math.max(1, Math.ceil(totalDevices / 127));
+      const loops250 = Math.max(1, Math.ceil(totalDevices / 250));
+
+      const standbyMa = 150 + (smoke * 0.4) + (heat * 0.4) + (mcp * 0.4) + (sounder * 0.6);
+      const alarmMa = 500 + (smoke * 1.0) + (heat * 1.0) + (mcp * 2.0) + (sounder * 25.0);
+      const ah = ((standbyMa / 1000) * standbyHrs + (alarmMa / 1000) * alarmHrs) * 1.2;
+
+      document.getElementById('fapaTotalDev').textContent = totalDevices;
+      document.getElementById('fapaLoops127').textContent = loops127 + (loops127 === 1 ? ' loop' : ' loops');
+      document.getElementById('fapaLoops250').textContent = loops250 + (loops250 === 1 ? ' loop' : ' loops');
+      document.getElementById('fapaCurrSummary').textContent = `${standbyMa.toFixed(0)} mA / ${alarmMa.toFixed(0)} mA`;
+      document.getElementById('fapaBattAh').textContent = ah.toFixed(1);
+    }
+
+    fapaInputs.forEach(id => {
+      const el = document.getElementById(id);
+      el.addEventListener('input', calculateFapa);
+      el.addEventListener('change', calculateFapa);
+    });
+    calculateFapa();
+
+    // IP Subnet Calculator
+    const ipInput = document.getElementById('ipInput');
+    const cidrSelect = document.getElementById('cidrSelect');
+    const ipError = document.getElementById('ipError');
+
+    function intToIp(num) {
+      return [
+        (num >>> 24) & 255,
+        (num >>> 16) & 255,
+        (num >>> 8) & 255,
+        num & 255
+      ].join('.');
+    }
+
+    function calculateSubnet() {
+      const raw = ipInput.value.trim();
+      const parts = raw.split('.');
+      const valid = parts.length === 4 && parts.every(p => /^\d+$/.test(p) && +p >= 0 && +p <= 255);
+
+      if (!valid) {
+        ipError.classList.remove('hidden');
+        return;
+      }
+      ipError.classList.add('hidden');
+
+      const cidr = parseInt(cidrSelect.value, 10);
+      const ipInt = parts.reduce((acc, oct) => (acc << 8) + parseInt(oct, 10), 0) >>> 0;
+      const mask = cidr === 0 ? 0 : (0xFFFFFFFF << (32 - cidr)) >>> 0;
+      const net = (ipInt & mask) >>> 0;
+      const bcast = (net | (~mask >>> 0)) >>> 0;
+      const total = Math.pow(2, 32 - cidr);
+      const usable = total > 2 ? total - 2 : 0;
+
+      document.getElementById('outMask').textContent = intToIp(mask);
+      document.getElementById('outNet').textContent = intToIp(net);
+      document.getElementById('outBcast').textContent = intToIp(bcast);
+      document.getElementById('outFirst').textContent = usable > 0 ? intToIp(net + 1) : '-';
+      document.getElementById('outLast').textContent = usable > 0 ? intToIp(bcast - 1) : '-';
+      document.getElementById('outTotal').textContent = total.toLocaleString();
+      document.getElementById('outUsable').textContent = usable.toLocaleString();
+
+      const tipEl = document.getElementById('ipTipText');
+      if (usable <= 6) {
+        tipEl.textContent = `Point-to-point link / tiny rack (${usable} usable IPs — ideal for switch uplinks or NVR-to-router links).`;
+      } else if (usable <= 62) {
+        tipEl.textContent = `Small site VLAN (${usable} usable IPs — fits ~${Math.max(1, usable - 4)} IP cameras + NVR + switch).`;
+      } else if (usable <= 254) {
+        tipEl.textContent = `Standard ELV VLAN (${usable} usable IPs — great for up to ~${usable - 10} IP cameras, NVRs & switches).`;
+      } else {
+        tipEl.textContent = `Large campus / multi-building subnet (${usable.toLocaleString()} usable IPs). Consider splitting into /24 VLANs for broadcast control.`;
+      }
+    }
+
+    ipInput.addEventListener('input', calculateSubnet);
+    cidrSelect.addEventListener('change', calculateSubnet);
+    calculateSubnet();
+
+    // Form & WhatsApp
+    const surveyForm = document.getElementById('surveyForm');
+    const formToast = document.getElementById('formToast');
+    const whatsappBtn = document.getElementById('whatsappBtn');
+
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxYHezyiZJLA7eneM80w8Hl735tehWlwc5fYpr42MnUhLQAJzRtgvE6Pu_O2lm24pvGbA/exec';
+
+surveyForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const submitBtn = surveyForm.querySelector('button[type="submit"]');
+  const originalText = submitBtn.textContent;
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+
+  const payload = {
+    name: document.getElementById('fName').value.trim(),
+    company: document.getElementById('fCompany').value.trim(),
+    phone: document.getElementById('fPhone').value.trim(),
+    service: document.getElementById('fService').value,
+    msg: document.getElementById('fMsg').value.trim()
+  };
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    });
+
+    formToast.textContent = 'Thank you! Your request has been submitted. We will contact you shortly.';
+    formToast.classList.remove('hidden');
+    surveyForm.reset();
+    setTimeout(() => formToast.classList.add('hidden'), 6000);
+  } catch (err) {
+    alert('Could not send right now. Please try again later.');
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = originalText;
+  }
+});
+
+
+    whatsappBtn.addEventListener('click', () => {
+      const name = document.getElementById('fName').value.trim() || 'Client';
+      const company = document.getElementById('fCompany').value.trim() || '-';
+      const phone = document.getElementById('fPhone').value.trim() || '-';
+      const service = document.getElementById('fService').value;
+      const msg = document.getElementById('fMsg').value.trim() || 'Requesting a site survey in Bengaluru.';
+
+      const text = encodeURIComponent(
+        `Hello Drevix Solutions,\nName: ${name}\nCompany: ${company}\nPhone: ${phone}\nService: ${service}\nDetails: ${msg}`
+      );
+      window.open(`https://wa.me/918401135919?text=${text}`, '_blank', 'noopener');
+    });
+       // Hero Background Auto Carousel Logic
+    const heroSlides = document.querySelectorAll('.hero-bg-slide');
+    const heroBadge = document.getElementById('heroSlideBadge');
+    const heroCaption = document.getElementById('heroSlideCaption');
+    const heroDotsContainer = document.getElementById('heroCarouselDots');
+
+    const heroSlideMeta = [
+      { badge: 'CCTV & VMS', badgeClass: 'bg-amber-400 text-navy', caption: 'Security Operations Center & IP Surveillance' },
+      { badge: 'FAPA Systems', badgeClass: 'bg-red-500 text-white', caption: 'Addressable Fire Alarm, Detectors & Beam Protection' },
+      { badge: 'Access Control', badgeClass: 'bg-blue-500 text-white', caption: 'Multi-Door Controllers, Power Supply & IP Intercom' },
+      { badge: 'Networking', badgeClass: 'bg-sky-400 text-navy', caption: 'Cat6A/Fiber Cabling, PoE Switches & Enterprise Wi-Fi' },
+      { badge: 'AMC & FM', badgeClass: 'bg-emerald-400 text-navy', caption: 'Preventive Diagnostics & SLA Maintenance Support' },
+      { badge: 'Fire Protection', badgeClass: 'bg-red-600 text-white', caption: 'Industrial Fire Pump Room & Sprinkler Integration' },
+      { badge: 'Biometrics', badgeClass: 'bg-indigo-400 text-navy', caption: 'Facial Recognition, RFID Readers & Maglock Hardware' }
+    ];
+
+    let heroIdx = 0;
+    let heroTimer;
+
+    if (heroSlides.length > 0 && heroDotsContainer) {
+      heroSlides.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', `Show slide ${i + 1}`);
+        dot.className = `h-2 rounded-full transition-all duration-300 ${i === 0 ? 'w-6 bg-amber-400' : 'w-2 bg-white/40 hover:bg-white'}`;
+        dot.addEventListener('click', () => {
+          showHeroSlide(i);
+          resetHeroTimer();
+        });
+        heroDotsContainer.appendChild(dot);
+      });
+
+      function showHeroSlide(index) {
+        heroIdx = (index + heroSlides.length) % heroSlides.length;
+
+        heroSlides.forEach((img, idx) => {
+          img.style.opacity = idx === heroIdx ? '1' : '0';
+        });
+
+        const meta = heroSlideMeta[heroIdx];
+        if (heroBadge && heroCaption && meta) {
+          heroBadge.textContent = meta.badge;
+          heroBadge.className = `inline-block px-2.5 py-1 rounded-md text-[10px] sm:text-xs font-bold uppercase tracking-wider shadow-sm transition-colors duration-500 ${meta.badgeClass}`;
+          heroCaption.textContent = meta.caption;
+        }
+
+        Array.from(heroDotsContainer.children).forEach((dot, idx) => {
+          dot.className = `h-2 rounded-full transition-all duration-300 ${idx === heroIdx ? 'w-6 bg-amber-400' : 'w-2 bg-white/40 hover:bg-white'}`;
+        });
+      }
+
+      function resetHeroTimer() {
+        clearInterval(heroTimer);
+        heroTimer = setInterval(() => showHeroSlide(heroIdx + 1), 4500);
+      }
+
+      resetHeroTimer();
+    }
+
+  </script>
+</body>
+</html>
